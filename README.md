@@ -6,10 +6,11 @@ This project builds an end-to-end Machine Learning pipeline to predict passenger
 ## 2. Repository Structure
 ```text
 ├── data/
-│   ├── train.csv
-│   └── test.csv
-├── notebooks/
-│   └── titanic_pipeline.ipynb
-├── submission.csv
-├── requirements.txt
-└── README.md
+│   ├── gender_submission.csv
+│   ├── test.csv
+│   └── train.csv
+├── .gitignore
+├── Colab.ipynb
+├── LICENSE
+├── README.md
+└── requirements.txt
